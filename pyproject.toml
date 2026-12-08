@@ -1,0 +1,10 @@
+[project]
+name = "radar-kalman-tracker"
+version = "0.1.0"
+description = "1-D constant-velocity Kalman filter for radar target tracking, with outlier gating and NIS consistency checks"
+requires-python = ">=3.9"
+dependencies = ["numpy", "matplotlib", "cryptography"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
